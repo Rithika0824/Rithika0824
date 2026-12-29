@@ -1,4 +1,4 @@
-## Hi there 👋
+
 # Hi, I'm Rithika S 👋
 
 ### Aspiring Software Engineer | AI/ML Enthusiast | Entrepreneur
